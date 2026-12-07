@@ -3,7 +3,7 @@
 alter table public.waitlist
   add column if not exists name text,
   add column if not exists location text,
-  add column if not exists cats text,
+  add column if not exists pets text,
   add column if not exists source text,
   add column if not exists wants_to_test boolean default false,
   add column if not exists consent_text text;
